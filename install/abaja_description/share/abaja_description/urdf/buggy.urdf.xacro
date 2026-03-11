@@ -1,0 +1,139 @@
+<?xml version="1.0"?>
+<robot name="offroad_buggy">
+
+<!-- ====================== -->
+<!-- CHASSIS -->
+<!-- ====================== -->
+
+<link name="base_link">
+  <inertial>
+    <mass value="210"/>
+    <origin xyz="0 0 0.655"/>
+    <inertia ixx="18" ixy="0" ixz="0"
+             iyy="22" iyz="0"
+             izz="30"/>
+  </inertial>
+
+  <visual>
+    <origin xyz="0 0 0.5"/>
+    <geometry>
+      <box size="1.5 1.0 0.7"/>
+    </geometry>
+  </visual>
+
+</link>
+
+
+<!-- ====================== -->
+<!-- FRONT LEFT WHEEL -->
+<!-- ====================== -->
+
+<link name="front_left_wheel">
+
+  <visual>
+    <origin rpy="1.57 0 0"/>
+    <geometry>
+      <cylinder radius="0.23" length="0.18"/>
+    </geometry>
+  </visual>
+
+</link>
+
+
+<joint name="front_left_wheel_joint" type="continuous">
+
+  <parent link="base_link"/>
+  <child link="front_left_wheel"/>
+
+  <origin xyz="0.668 0.6604 0.23"/>
+
+  <axis xyz="1 0 0"/>
+
+</joint>
+
+
+<!-- ====================== -->
+<!-- FRONT RIGHT WHEEL -->
+<!-- ====================== -->
+
+<link name="front_right_wheel">
+
+  <visual>
+    <origin rpy="1.57 0 0"/>
+    <geometry>
+      <cylinder radius="0.23" length="0.18"/>
+    </geometry>
+  </visual>
+
+</link>
+
+
+<joint name="front_right_wheel_joint" type="continuous">
+
+  <parent link="base_link"/>
+  <child link="front_right_wheel"/>
+
+  <origin xyz="0.668 -0.6604 0.23"/>
+
+  <axis xyz="1 0 0"/>
+
+</joint>
+
+
+<!-- ====================== -->
+<!-- REAR LEFT WHEEL -->
+<!-- ====================== -->
+
+<link name="rear_left_wheel">
+
+  <visual>
+    <origin rpy="1.57 0 0"/>
+    <geometry>
+      <cylinder radius="0.25" length="0.20"/>
+    </geometry>
+  </visual>
+
+</link>
+
+
+<joint name="rear_left_wheel_joint" type="continuous">
+
+  <parent link="base_link"/>
+  <child link="rear_left_wheel"/>
+
+  <origin xyz="-0.668 0.6604 0.25"/>
+
+  <axis xyz="1 0 0"/>
+
+</joint>
+
+
+<!-- ====================== -->
+<!-- REAR RIGHT WHEEL -->
+<!-- ====================== -->
+
+<link name="rear_right_wheel">
+
+  <visual>
+    <origin rpy="1.57 0 0"/>
+    <geometry>
+      <cylinder radius="0.25" length="0.20"/>
+    </geometry>
+  </visual>
+
+</link>
+
+
+<joint name="rear_right_wheel_joint" type="continuous">
+
+  <parent link="base_link"/>
+  <child link="rear_right_wheel"/>
+
+  <origin xyz="-0.668 -0.6604 0.25"/>
+
+  <axis xyz="1 0 0"/>
+
+</joint>
+
+
+</robot>

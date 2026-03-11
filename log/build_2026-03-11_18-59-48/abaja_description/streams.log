@@ -1,0 +1,44 @@
+[0.053s] Invoking command in '/home/mridula/sim_ros2_ws/build/abaja_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /home/mridula/sim_ros2_ws/src/abaja_description -DCMAKE_INSTALL_PREFIX=/home/mridula/sim_ros2_ws/install/abaja_description
+[0.521s] -- The C compiler identification is GNU 11.4.0
+[1.291s] -- The CXX compiler identification is GNU 11.4.0
+[3.517s] -- Detecting C compiler ABI info
+[4.143s] -- Detecting C compiler ABI info - done
+[4.151s] -- Check for working C compiler: /usr/bin/cc - skipped
+[4.162s] -- Detecting C compile features
+[4.164s] -- Detecting C compile features - done
+[4.171s] -- Detecting CXX compiler ABI info
+[4.708s] -- Detecting CXX compiler ABI info - done
+[4.716s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[4.716s] -- Detecting CXX compile features
+[4.717s] -- Detecting CXX compile features - done
+[4.735s] -- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)
+[4.919s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[5.060s] -- Found ament_lint_auto: 0.12.14 (/opt/ros/humble/share/ament_lint_auto/cmake)
+[5.166s] -- Added test 'flake8' to check Python code syntax and style conventions
+[5.167s] -- Added test 'lint_cmake' to check CMake code style
+[5.169s] -- Added test 'pep257' to check Python code against some of the docstring style conventions in PEP 257
+[5.172s] -- Added test 'xmllint' to check XML markup files
+[5.175s] -- Configuring done
+[5.178s] -- Generating done
+[5.180s] -- Build files have been written to: /home/mridula/sim_ros2_ws/build/abaja_description
+[5.185s] Invoked command in '/home/mridula/sim_ros2_ws/build/abaja_description' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /home/mridula/sim_ros2_ws/src/abaja_description -DCMAKE_INSTALL_PREFIX=/home/mridula/sim_ros2_ws/install/abaja_description
+[5.188s] Invoking command in '/home/mridula/sim_ros2_ws/build/abaja_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/mridula/sim_ros2_ws/build/abaja_description -- -j16 -l16
+[5.225s] Invoked command in '/home/mridula/sim_ros2_ws/build/abaja_description' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/mridula/sim_ros2_ws/build/abaja_description -- -j16 -l16
+[5.227s] Invoking command in '/home/mridula/sim_ros2_ws/build/abaja_description': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/mridula/sim_ros2_ws/build/abaja_description
+[5.235s] -- Install configuration: ""
+[5.235s] -- Installing: /home/mridula/sim_ros2_ws/install/abaja_description/share/ament_index/resource_index/package_run_dependencies/abaja_description
+[5.236s] -- Installing: /home/mridula/sim_ros2_ws/install/abaja_description/share/ament_index/resource_index/parent_prefix_path/abaja_description
+[5.237s] -- Installing: /home/mridula/sim_ros2_ws/install/abaja_description/share/abaja_description/environment/ament_prefix_path.sh
+[5.237s] -- Installing: /home/mridula/sim_ros2_ws/install/abaja_description/share/abaja_description/environment/ament_prefix_path.dsv
+[5.238s] -- Installing: /home/mridula/sim_ros2_ws/install/abaja_description/share/abaja_description/environment/path.sh
+[5.238s] -- Installing: /home/mridula/sim_ros2_ws/install/abaja_description/share/abaja_description/environment/path.dsv
+[5.238s] -- Installing: /home/mridula/sim_ros2_ws/install/abaja_description/share/abaja_description/local_setup.bash
+[5.238s] -- Installing: /home/mridula/sim_ros2_ws/install/abaja_description/share/abaja_description/local_setup.sh
+[5.239s] -- Installing: /home/mridula/sim_ros2_ws/install/abaja_description/share/abaja_description/local_setup.zsh
+[5.239s] -- Installing: /home/mridula/sim_ros2_ws/install/abaja_description/share/abaja_description/local_setup.dsv
+[5.239s] -- Installing: /home/mridula/sim_ros2_ws/install/abaja_description/share/abaja_description/package.dsv
+[5.240s] -- Installing: /home/mridula/sim_ros2_ws/install/abaja_description/share/ament_index/resource_index/packages/abaja_description
+[5.240s] -- Installing: /home/mridula/sim_ros2_ws/install/abaja_description/share/abaja_description/cmake/abaja_descriptionConfig.cmake
+[5.240s] -- Installing: /home/mridula/sim_ros2_ws/install/abaja_description/share/abaja_description/cmake/abaja_descriptionConfig-version.cmake
+[5.240s] -- Installing: /home/mridula/sim_ros2_ws/install/abaja_description/share/abaja_description/package.xml
+[5.243s] Invoked command in '/home/mridula/sim_ros2_ws/build/abaja_description' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/mridula/sim_ros2_ws/build/abaja_description
